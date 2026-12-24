@@ -1,0 +1,17 @@
+export const TILE_COLORS = [
+  { id: 'default', class: 'bg-surface-inset', headerClass: 'bg-surface', borderClass: 'border-border-subtle' },
+  { id: 'blush', class: 'bg-blush', headerClass: 'bg-blush-header', borderClass: 'border-blush-header/40' },
+  { id: 'peach', class: 'bg-peach', headerClass: 'bg-peach-header', borderClass: 'border-peach-header/40' },
+  { id: 'lemon', class: 'bg-lemon', headerClass: 'bg-lemon-header', borderClass: 'border-lemon-header/40' },
+  { id: 'mint', class: 'bg-mint', headerClass: 'bg-mint-header', borderClass: 'border-mint-header/40' },
+  { id: 'ice', class: 'bg-ice', headerClass: 'bg-ice-header', borderClass: 'border-ice-header/40' },
+  { id: 'lavender', class: 'bg-lavender', headerClass: 'bg-lavender-header', borderClass: 'border-lavender-header/40' },
+  { id: 'aqua', class: 'bg-aqua', headerClass: 'bg-aqua-header', borderClass: 'border-aqua-header/40' },
+  { id: 'sage', class: 'bg-sage', headerClass: 'bg-sage-header', borderClass: 'border-sage-header/40' },
+  { id: 'coral', class: 'bg-coral', headerClass: 'bg-coral-header', borderClass: 'border-coral-header/40' },
+  { id: 'lilac', class: 'bg-lilac', headerClass: 'bg-lilac-header', borderClass: 'border-lilac-header/40' },
+  { id: 'periwinkle', class: 'bg-periwinkle', headerClass: 'bg-periwinkle-header', borderClass: 'border-periwinkle-header/40' },
+  { id: 'mustard', class: 'bg-mustard', headerClass: 'bg-mustard-header', borderClass: 'border-mustard-header/40' },
+  { id: 'pistachio', class: 'bg-pistachio', headerClass: 'bg-pistachio-header', borderClass: 'border-pistachio-header/40' },
+  { id: 'rosewater', class: 'bg-rosewater', headerClass: 'bg-rosewater-header', borderClass: 'border-rosewater-header/40' },
+];

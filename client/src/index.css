@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Base semantic colors */
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-primary: #1d5ab9;
+  --color-on-primary: #ffffff;
+  --color-surface-inset: #f1f5f9;
+  --color-warning: #78350f;
+  --color-warning-surface: #fffbeb;
+  --color-danger: #991b1b;
+  --color-danger-surface: #fef2f2;
+  --color-success: #166534;
+  --color-success-surface: #f0fdf4;
+  --color-border-subtle: #e2e8f0;
+  
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* Custom Pastel Theme */
+  --color-blush: #FFE5E5;
+  --color-blush-header: #FFB3BA;
+  --color-peach: #FFF0E5;
+  --color-peach-header: #FFDFBA;
+  --color-lemon: #FFFFE5;
+  --color-lemon-header: #FFF5BA;
+  --color-mint: #E5FFE9;
+  --color-mint-header: #BAFFC9;
+  --color-ice: #E5F2FF;
+  --color-ice-header: #BAE1FF;
+  --color-lavender: #F2E5FF;
+  --color-lavender-header: #E2CBF7;
+  --color-aqua: #E5F8F6;
+  --color-aqua-header: #A2E1DB;
+  --color-sage: #EFF3E7;
+  --color-sage-header: #C1D5A4;
+  --color-coral: #FDECEB;
+  --color-coral-header: #F88379;
+  --color-lilac: #F4EDF4;
+  --color-lilac-header: #C8A2C8;
+  --color-periwinkle: #EEEEFF;
+  --color-periwinkle-header: #CCCCFF;
+  --color-mustard: #FDF9EE;
+  --color-mustard-header: #F6E3BA;
+  --color-pistachio: #EEF6EB;
+  --color-pistachio-header: #B2D3C2;
+  --color-rosewater: #FDF0F3;
+  --color-rosewater-header: #E8B4B8;
+
+  /* Calendar Colors (Google Palette) */
+  --color-calendar-lavender: #E8EAF6;
+  --color-calendar-lavender-text: #3F51B5;
+  --color-calendar-sage: #E8F5E9;
+  --color-calendar-sage-text: #246029;
+  --color-calendar-grape: #F3E5F5;
+  --color-calendar-grape-text: #7B1FA2;
+  --color-calendar-flamingo: #FCE4EC;
+  --color-calendar-flamingo-text: #C2185B;
+  --color-calendar-banana: #FFFDE7;
+  --color-calendar-banana-text: #765400;
+  --color-calendar-tangerine: #FFF3E0;
+  --color-calendar-tangerine-text: #9A3412;
+  --color-calendar-peacock: #E1F5FE;
+  --color-calendar-peacock-text: #075985;
+  --color-calendar-graphite: #F5F5F5;
+  --color-calendar-graphite-text: #616161;
+  --color-calendar-blueberry: #E3F2FD;
+  --color-calendar-blueberry-text: #184E96;
+  --color-calendar-basil: #F1F8E9;
+  --color-calendar-basil-text: #365314;
+  --color-calendar-tomato: #FFEBEE;
+  --color-calendar-tomato-text: #B91C1C;
+
+  /* Meal Plan Colors */
+  --color-meal-breakfast: #fdf2e9;
+  --color-meal-lunch: #e6f7f5;
+  --color-meal-dinner: #f3f0ff;
+  --color-meal-snack: #f8f9fa;
+  --color-meal-breakfast-border: #fbe5d6;
+  --color-meal-lunch-border: #ccede9;
+  --color-meal-dinner-border: #e5dbff;
+  --color-meal-snack-border: #e9ecef;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    background-color: var(--color-background);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    user-select: none;
+    touch-action: pan-x pan-y;
+  }
+
+  :root.dark {
+    color-scheme: dark;
+    --color-background: #0d1420;
+    --color-surface: #1c2838;
+    --color-surface-inset: #141f2e;
+    --color-text-primary: #edf2f8;
+    --color-text-secondary: #b6c4d6;
+    --color-border-subtle: #394a60;
+    --color-primary: #9bc5ff;
+    --color-on-primary: #10233e;
+    --color-warning: #ffd69c;
+    --color-warning-surface: #362919;
+    --color-danger: #ffb0b7;
+    --color-danger-surface: #39222b;
+    --color-success: #a3e7b7;
+    --color-success-surface: #1d342e;
+
+    /* Colored lists and balances */
+    --color-blush: #2e2e3c;
+    --color-blush-header: #574854;
+    --color-peach: #2e333c;
+    --color-peach-header: #575554;
+    --color-lemon: #2e363c;
+    --color-lemon-header: #575b54;
+    --color-mint: #26373e;
+    --color-mint-header: #435e59;
+    --color-ice: #263444;
+    --color-ice-header: #435568;
+    --color-lavender: #2b3143;
+    --color-lavender-header: #4e4f66;
+    --color-aqua: #233440;
+    --color-aqua-header: #3c555e;
+    --color-sage: #27323a;
+    --color-sage-header: #45524e;
+    --color-coral: #2e2834;
+    --color-coral-header: #553a42;
+    --color-lilac: #282c3e;
+    --color-lilac-header: #474359;
+    --color-periwinkle: #283144;
+    --color-periwinkle-header: #484f68;
+    --color-mustard: #2d343c;
+    --color-mustard-header: #545654;
+    --color-pistachio: #25323d;
+    --color-pistachio-header: #405157;
+    --color-rosewater: #2c2e3c;
+    --color-rosewater-header: #504854;
+
+    /* Calendar event palettes */
+    --color-calendar-lavender: #353f53;
+    --color-calendar-lavender-text: #cbd4ff;
+    --color-calendar-sage: #324346;
+    --color-calendar-sage-text: #b9e7bb;
+    --color-calendar-grape: #393a51;
+    --color-calendar-grape-text: #e0bcf1;
+    --color-calendar-flamingo: #3f3c4c;
+    --color-calendar-flamingo-text: #ffc2db;
+    --color-calendar-banana: #3f413e;
+    --color-calendar-banana-text: #ffde8e;
+    --color-calendar-tangerine: #3f3d42;
+    --color-calendar-tangerine-text: #ffcaa2;
+    --color-calendar-peacock: #304253;
+    --color-calendar-peacock-text: #afe6ff;
+    --color-calendar-graphite: #39424f;
+    --color-calendar-graphite-text: #dde3eb;
+    --color-calendar-blueberry: #324053;
+    --color-calendar-blueberry-text: #b9d9ff;
+    --color-calendar-basil: #374343;
+    --color-calendar-basil-text: #d6e9a8;
+    --color-calendar-tomato: #3f3b48;
+    --color-calendar-tomato-text: #ffc1c1;
+
+    /* Meal planner categories */
+    --color-meal-breakfast: #2f2f35;
+    --color-meal-breakfast-border: #5b4b44;
+    --color-meal-lunch: #20343f;
+    --color-meal-lunch-border: #36585c;
+    --color-meal-dinner: #292f47;
+    --color-meal-dinner-border: #4c4c70;
+    --color-meal-snack: #273040;
+    --color-meal-snack-border: #474f5f;
+  }
+}
+
+@utility touch-target {
+  min-height: 48px;
+  min-width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,48 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "./generated/client"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model ListColumn {
+  id       String @id
+  title    String
+  order    Float
+  color    String?
+  boardId  String     @default("default")
+  tasks    Task[]
+}
+
+model Task {
+  id        String     @id
+  content   String
+  assignee  String?
+  order     Float
+  columnId  String
+  completed Boolean    @default(false)
+  column    ListColumn @relation(fields: [columnId], references: [id], onDelete: Cascade)
+}
+
+model CalendarEvent {
+  publicId    String   @unique @default(uuid())
+  id          String
+  title       String
+  description String?
+  start       DateTime
+  end         DateTime
+  isAllDay    Boolean  @default(false)
+  location    String?
+  calendarId  String
+  color       String?
+  updatedAt   DateTime @updatedAt
+
+  @@id([calendarId, id])
+}
+
+model SystemConfig {
+  key   String @id
+  value String
+}

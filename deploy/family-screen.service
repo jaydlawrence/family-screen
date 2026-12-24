@@ -1,0 +1,14 @@
+[Unit]
+Description=Family Screen kiosk backend
+StartLimitIntervalSec=0
+
+[Service]
+Type=exec
+WorkingDirectory=%D/family-screen/current/server
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PORT=3005
+EnvironmentFile=%E/family-screen/kiosk.env
+ExecStart=/usr/bin/env node dist/index.js
+Restart=on-failure
+RestartSec=2s
+UMask=0077

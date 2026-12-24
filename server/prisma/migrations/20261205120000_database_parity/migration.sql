@@ -1,0 +1,10 @@
+BEGIN;
+
+ALTER TABLE "Task" ADD COLUMN "completed" BOOLEAN NOT NULL DEFAULT false;
+
+CREATE TABLE "SystemConfig" (
+    "key" TEXT NOT NULL PRIMARY KEY,
+    "value" TEXT NOT NULL
+);
+
+COMMIT;
