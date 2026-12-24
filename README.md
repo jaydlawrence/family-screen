@@ -4,6 +4,12 @@ Family Screen turns a Raspberry Pi and a touchscreen into a shared kitchen calen
 
 **[Install on a Raspberry Pi](docs/pi-install.md)** · [Try it on a computer](#try-it-on-a-computer) · [Connect your accounts](docs/configuration.md) · [Back up or update](docs/pi-maintenance.md)
 
+I wrote about [how I built this family calendar and organizer with a Raspberry Pi](https://jaydlawrence.dev/diy-family-calendar-raspberry-pi/).
+
+![Family Screen Home showing a four-day forecast, today’s schedule, meals and tasks](docs/images/home.png)
+
+*Home with fictional household data and sample weather.*
+
 The Pi runs the app and opens it in Chromium. You can explore the screens without an account. A physical Pi cold boot, touch alignment and overnight operation are still on the [hardware checklist](docs/pi-readiness.md).
 
 ## What each screen uses
@@ -64,3 +70,13 @@ node --test server/test/*.test.cjs client/test/*.test.mjs
 ```
 
 See the [Pi readiness plan](docs/pi-readiness.md) for hardware checks and [legacy database recovery](docs/pi-readiness.md#database-upgrade-and-recovery) before importing an older installation.
+
+## Contributing and security
+
+Start with the [contribution guide](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md). Use fictional data in issues and pull requests. Read [what the screen stores and shares](PRIVACY.md) before connecting accounts. [Report vulnerabilities privately](SECURITY.md).
+
+The maintainer reviews and publishes [versioned releases](https://github.com/jaydlawrence/family-screen/releases) manually. Until the first release, the installation guide uses the current main branch. See the [review and release process](docs/maintaining.md).
+
+## License
+
+Family Screen is available under the [MIT License](LICENSE). Third-party dependencies retain their own licenses.
