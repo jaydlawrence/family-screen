@@ -12,7 +12,7 @@ Leave unused integrations unconfigured. Providers receive requests from your dev
 | --- | --- |
 | Google Calendar | The server uses your service account to read events for the calendar IDs you specify. SQLite stores event and calendar identifiers, titles, times, all-day status and colors. |
 | Google Sheets | The server reads meal rows from `Sheet1!A:E` and names and balances from `Summary!B1:G2`. The app does not write to Sheets. The [optional allowance script](examples/spreadsheets/README.md) runs separately in Google and writes to the workbook on its own schedule. |
-| Trello | The server reads configured boards and sends edits, moves and completions back to Trello. Optional daily rotation can clear completions and delete and recreate cards, including during startup or manual sync. SQLite keeps lists, card data, assignees, identifiers, sync state and rotation progress. |
+| Trello | The server reads configured boards. Even with rotation off, the screen can create, edit, move, complete and permanently delete cards or archive lists in Trello. The local API can also create lists. Optional daily rotation can clear completions and delete and recreate cards, including during startup or manual sync. SQLite keeps lists, card data, assignees, identifiers, sync state and rotation progress. |
 | OpenWeather | The server sends the configured city query and API key to OpenWeather for the forecast. |
 | Local photos | The app serves image files from the selected folder to the local browser. Filenames and original image metadata can reveal names, dates or locations. Use a dedicated folder of safe copies. |
 
