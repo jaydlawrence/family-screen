@@ -1,0 +1,42 @@
+name: Bug report
+description: Describe a problem using fictional data.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Use fictional examples. Leave out names, locations, account IDs, links to private resources, logs, keys, databases and photos.
+        [Report security problems privately](https://github.com/jaydlawrence/family-screen/security/advisories/new).
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include the release or commit, device model, operating system and browser.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Give the smallest steps on a clean installation with sample data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened instead?
+      description: Summarize the error in your own words.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I checked the text and any attachments for household data and credentials and removed them.
+          required: true

@@ -29,6 +29,8 @@ cd "$HOME/family-screen-src"
 cat .nvmrc
 ```
 
+Until the first stable [GitHub release](https://github.com/jaydlawrence/family-screen/releases), use the cloned `main` branch. Once a stable release is available, choose its exact tag. In the clone, replace `TAG` in `git switch --detach refs/tags/TAG` with that tag and run the command. Confirm `git rev-parse HEAD` matches the release commit before continuing. Stop if the switch fails or the commit differs. Read the installation guide and `.nvmrc` at the selected revision.
+
 The project pins Node **24.23.0**. If that version and npm are already available, skip to the version check. Otherwise, this block installs the [official Linux ARM64 build](https://nodejs.org/en/download/archive/v24.23.0) for your user and checks the [published checksum](https://nodejs.org/dist/v24.23.0/SHASUMS256.txt). It stops if a destination already exists.
 
 ```bash

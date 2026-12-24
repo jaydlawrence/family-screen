@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest an improvement or discuss a change before writing code.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Use fictional examples. Leave out names, locations, account IDs, links to private resources, logs, keys, databases and photos.
+        [Report security problems privately](https://github.com/jaydlawrence/family-screen/security/advisories/new).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Give a fictional example of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: How should it work?
+      description: Describe the desired behavior and any alternatives.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: What would change for existing installations?
+      description: Mention any new service, dependency, network access, data storage or permissions. Say how to opt out, or write “none” or “unsure”.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I checked the text and any attachments for household data and credentials and removed them.
+          required: true

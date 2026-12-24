@@ -87,7 +87,12 @@ git -C "$source_checkout" fetch origin
 git -C "$source_checkout" log --oneline HEAD..origin/main
 ```
 
-To update to the latest release on `main`, run `git -C "$source_checkout" merge --ff-only origin/main` on a clean `main` branch. Repeat [Build a release](pi-install.md#4-build-a-release) in this terminal. Confirm `release` points to the new directory. Leave the current release in place.
+Choose the source revision before building. The tip of `main` may be ahead of the last tested release.
+
+- **Until the first stable release**, run `git -C "$source_checkout" merge --ff-only origin/main` on a clean `main` branch.
+- **For a stable release**, find its exact tag and commit on [GitHub Releases](https://github.com/jaydlawrence/family-screen/releases). Replace `TAG` in `git -C "$source_checkout" switch --detach refs/tags/TAG` with that tag and run the command. Check that `git -C "$source_checkout" rev-parse HEAD` matches the release commit. Review the changes through that commit and the release notes.
+
+Stop if the update fails or the revision differs. Repeat [Build a release](pi-install.md#4-build-a-release) in this terminal. Confirm `release` points to the new directory. Leave the current release in place.
 
 ## Rehearse the migration
 
