@@ -20,5 +20,5 @@ Keep public changes separate from live installations. Select reviewed changes ma
 
 1. Choose a reviewed commit on `main` and a new version such as `v1.0.0`. Check the diff since the last release, license notices and outstanding security alerts. Scan a clean source archive for secrets and personal data.
 2. Repeat a clean install, build, lint and tests. Exercise the [Pi checklist](pi-readiness.md) and [backup and recovery steps](pi-maintenance.md) with disposable data. Record hardware checks still outstanding.
-3. The owner creates a [GitHub release](https://github.com/jaydlawrence/family-screen/releases) manually. Target the verified commit, confirm the tag points to that commit, and list changes, upgrade steps, migration risks, rollback limits and known issues. Publish only after checking the draft. Never move an existing version tag.
+3. The owner creates a [GitHub release](https://github.com/jaydlawrence/family-screen/releases) manually. Target the verified commit, confirm the tag points to that commit, and include its full commit ID, changes, upgrade steps, migration risks, rollback limits and known issues. Publish only after checking the draft. Never move an existing version tag.
 4. Recommend a specific published tag for installations. Keep updates opt-in. Never install changes directly from an outside pull request.
